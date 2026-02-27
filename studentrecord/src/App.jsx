@@ -1,13 +1,18 @@
-
-
-
+import Handleevent from "./Handleevent"
+import Onchange from "./Onchange"
+import Welcome from "./Welcome"
 function App() {
 
     return (
-            <div>
-                <h1>hii i'm seefa</h1>
-                <h2>pani puri </h2>
-            </div>
+        <>
+        
+        <Welcome name="seefa" age="19"/>    
+
+            <Onchange/>   
+        <Handleevent/>
+        </>
+                
+            
 
     )
 }
